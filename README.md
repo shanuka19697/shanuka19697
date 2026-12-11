@@ -95,8 +95,8 @@ I'm a developer from Sri Lanka passionate about building intelligent, scalable a
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=shanuka19697&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;rank_icon=github" alt="GitHub contribution statistics" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shanuka19697&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages in public repositories" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shanuka19697&amp;theme=tokyonight" alt="GitHub contribution statistics" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shanuka19697&amp;theme=tokyonight" alt="Most used languages in public repositories" />
   <br/><br/>
   <img width="75%" src="https://streak-stats.demolab.com?user=shanuka19697&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" />
   <br/><br/>
