@@ -72,20 +72,17 @@ I'm a developer from Sri Lanka passionate about building intelligent, scalable a
 ### AI, Machine Learning & Data Science
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv,anaconda&amp;perline=5" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV and Anaconda" />
 <br/>
-<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" />&nbsp;&nbsp;
-<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" />&nbsp;&nbsp;
-<img height="48" src="https://cdn.simpleicons.org/googlecolab/F9AB00" alt="Google Colab" />
+<img width="48" height="48" src="./icons/pandas.svg" alt="Pandas" />&nbsp;
+<img width="48" height="48" src="./icons/numpy.svg" alt="NumPy" />&nbsp;
+<img width="48" height="48" src="./icons/colab.svg" alt="Google Colab" />
 
 ### Generative AI & LLMs
-<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" alt="Hugging Face" />&nbsp;&nbsp;
-<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" alt="LangChain" />&nbsp;&nbsp;
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/FFFFFF" />
-  <img height="48" src="https://cdn.simpleicons.org/ollama/000000" alt="Ollama" />
-</picture>&nbsp;&nbsp;
-<img height="48" src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" />&nbsp;&nbsp;
-<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini" />&nbsp;&nbsp;
-<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" alt="Claude" />
+<img width="48" height="48" src="./icons/huggingface.svg" alt="Hugging Face" />&nbsp;
+<img width="48" height="48" src="./icons/langchain.svg" alt="LangChain" />&nbsp;
+<img width="48" height="48" src="./icons/ollama.svg" alt="Ollama" />&nbsp;
+<img width="48" height="48" src="./icons/chatgpt.svg" alt="ChatGPT" />&nbsp;
+<img width="48" height="48" src="./icons/gemini.svg" alt="Gemini" />&nbsp;
+<img width="48" height="48" src="./icons/claude.svg" alt="Claude" />
 
 ### Mobile Development
 <img src="https://skillicons.dev/icons?i=flutter,androidstudio" alt="Flutter and Android Studio" />
