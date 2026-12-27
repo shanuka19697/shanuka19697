@@ -70,10 +70,22 @@ I'm a developer from Sri Lanka passionate about building intelligent, scalable a
 <img src="https://skillicons.dev/icons?i=nodejs,express,spring,django,laravel,fastapi,flask&amp;perline=7" alt="Node.js, Express, Spring, Django, Laravel, FastAPI and Flask" />
 
 ### AI, Machine Learning & Data Science
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,scikitlearn,opencv,pandas,numpy,anaconda,colab&amp;perline=4" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV, Pandas, NumPy, Anaconda and Colab" />
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv,anaconda&amp;perline=5" alt="PyTorch, TensorFlow, Scikit-learn, OpenCV and Anaconda" />
+<br/>
+<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" />&nbsp;&nbsp;
+<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" />&nbsp;&nbsp;
+<img height="48" src="https://cdn.simpleicons.org/googlecolab/F9AB00" alt="Google Colab" />
 
 ### Generative AI & LLMs
-<img src="https://go-skill-icons.vercel.app/api/icons?i=huggingface,langchain,ollama,chatgpt,gemini,claude&amp;perline=6" alt="Hugging Face, LangChain, Ollama, ChatGPT, Gemini and Claude" />
+<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/huggingface-color.svg" alt="Hugging Face" />&nbsp;&nbsp;
+<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/langchain-color.svg" alt="LangChain" />&nbsp;&nbsp;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/FFFFFF" />
+  <img height="48" src="https://cdn.simpleicons.org/ollama/000000" alt="Ollama" />
+</picture>&nbsp;&nbsp;
+<img height="48" src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" alt="ChatGPT" />&nbsp;&nbsp;
+<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini" />&nbsp;&nbsp;
+<img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claude-color.svg" alt="Claude" />
 
 ### Mobile Development
 <img src="https://skillicons.dev/icons?i=flutter,androidstudio" alt="Flutter and Android Studio" />
