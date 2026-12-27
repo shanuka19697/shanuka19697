@@ -1,0 +1,26 @@
+<svg width="100%" viewBox="0 0 1200 90" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="fWave1" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="50%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#0891B2"/>
+    </linearGradient>
+    <linearGradient id="fWave2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6D28D9" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00D9FF" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#fWave2)">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0,90 L1200,90 L1200,30 Q900,0 600,35 T0,20 Z;
+              M0,90 L1200,90 L1200,18 Q900,48 600,18 T0,38 Z;
+              M0,90 L1200,90 L1200,30 Q900,0 600,35 T0,20 Z"/>
+  </path>
+  <path fill="url(#fWave1)">
+    <animate attributeName="d" dur="7s" repeatCount="indefinite"
+      values="M0,90 L1200,90 L1200,40 Q900,12 600,45 T0,32 Z;
+              M0,90 L1200,90 L1200,26 Q900,55 600,28 T0,45 Z;
+              M0,90 L1200,90 L1200,40 Q900,12 600,45 T0,32 Z"/>
+  </path>
+</svg>
